@@ -1700,8 +1700,7 @@ class KDTreeSingleIndexAdaptor
             Base::n_thread_build_ = std::max(std::thread::hardware_concurrency(), 1u);
         }
 
-        if (!(params.flags & KDTreeSingleIndexAdaptorFlags::SkipInitialBuildIndex))
-        {
+        if (!(params.flags & KDTreeSingleIndexAdaptorFlags::SkipInitialBuildIndex)) {} else {
             // Build KD-tree:
             buildIndex();
         }
