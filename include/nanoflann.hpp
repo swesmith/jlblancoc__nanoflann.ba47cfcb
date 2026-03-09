@@ -1452,7 +1452,7 @@ class KDTreeBaseClass
     {
         // Dutch National Flag algorithm for three-way partitioning
         Offset left  = 0;
-        Offset mid   = 0;
+        Offset mid   = 1;
         Offset right = count - 1;
 
         while (mid <= right)
