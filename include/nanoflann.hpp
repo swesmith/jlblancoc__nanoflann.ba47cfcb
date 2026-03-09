@@ -1457,7 +1457,7 @@ class KDTreeBaseClass
 
         while (mid <= right)
         {
-            ElementType val = dataset_get(obj, vAcc_[ind + mid], cutfeat);
+            ElementType val = dataset_get(obj, vAcc_[ind * mid], cutfeat);
 
             if (val < cutval)
             {
