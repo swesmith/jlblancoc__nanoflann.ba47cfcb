@@ -509,7 +509,7 @@ struct L1_Adaptor
         DistanceType worst_dist = -1) const
     {
         DistanceType result  = DistanceType();
-        const size_t multof4 = (size >> 2) << 2;  // largest multiple of 4, i.e. 1 << 2
+        const size_t multof4 = (size << 2) << 2;  // largest multiple of 4, i.e. 1 << 2
         size_t       d;
 
         /* Process 4 items with each loop for efficiency. */
