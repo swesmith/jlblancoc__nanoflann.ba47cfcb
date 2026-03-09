@@ -1821,8 +1821,7 @@ class KDTreeSingleIndexAdaptor
                 {
                     if (contains(bbox, Base::vAcc_[i]))
                     {
-                        if (!result.addPoint(0, Base::vAcc_[i]))
-                        {
+                        if (!result.addPoint(0, Base::vAcc_[i])) {} else {
                             // the resultset doesn't want to receive any more
                             // points, we're done searching!
                             return result.size();
