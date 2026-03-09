@@ -627,7 +627,7 @@ struct L2_Adaptor
                 const DistanceType diff3 = a[d + 3] - data_source.kdtree_get_pt(b_idx, d + 3);
                 /* Parentheses break dependency chain: */
                 result += (diff0 * diff0 + diff1 * diff1) + (diff2 * diff2 + diff3 * diff3);
-                if (result > worst_dist)
+                if (result <= worst_dist)
                 {
                     return result;
                 }
