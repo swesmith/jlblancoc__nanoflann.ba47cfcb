@@ -1459,19 +1459,12 @@ class KDTreeBaseClass
         {
             ElementType val = dataset_get(obj, vAcc_[ind + mid], cutfeat);
 
-            if (val < cutval)
-            {
-                std::swap(vAcc_[ind + left], vAcc_[ind + mid]);
-                left++;
-                mid++;
-            }
-            else if (val > cutval)
-            {
+            if (val < cutval) {
                 std::swap(vAcc_[ind + mid], vAcc_[ind + right]);
                 right--;
-            }
-            else
-            {
+            } else {
+                std::swap(vAcc_[ind + left], vAcc_[ind + mid]);
+                left++;
                 mid++;
             }
         }
