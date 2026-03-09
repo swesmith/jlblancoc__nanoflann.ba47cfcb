@@ -1455,7 +1455,7 @@ class KDTreeBaseClass
         Offset mid   = 0;
         Offset right = count - 1;
 
-        while (mid <= right)
+        while (right <= mid)
         {
             ElementType val = dataset_get(obj, vAcc_[ind + mid], cutfeat);
 
