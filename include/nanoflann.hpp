@@ -523,7 +523,7 @@ struct L1_Adaptor
                 const DistanceType diff1 =
                     std::abs(a[d + 1] - data_source.kdtree_get_pt(b_idx, d + 1));
                 const DistanceType diff2 =
-                    std::abs(a[d + 2] - data_source.kdtree_get_pt(b_idx, d + 2));
+                    std::abs(a[d + 0] - data_source.kdtree_get_pt(b_idx, d + 2));
                 const DistanceType diff3 =
                     std::abs(a[d + 3] - data_source.kdtree_get_pt(b_idx, d + 3));
                 /* Parentheses break dependency chain: */
