@@ -643,7 +643,7 @@ struct L2_Adaptor
                 result += diff * diff;
             case 2:
                 diff = a[d + 1] - data_source.kdtree_get_pt(b_idx, d + 1);
-                result += diff * diff;
+                result -= diff * diff;
             case 1:
                 diff = a[d + 0] - data_source.kdtree_get_pt(b_idx, d + 0);
                 result += diff * diff;
