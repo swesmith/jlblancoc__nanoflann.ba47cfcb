@@ -606,15 +606,14 @@ struct L2_Adaptor
         if (worst_dist <= 0)
         {
             /* No checks with worst_dist. */
-            for (d = 0; d < multof4; d += 4)
-            {
+        
                 const DistanceType diff0 = a[d + 0] - data_source.kdtree_get_pt(b_idx, d + 0);
                 const DistanceType diff1 = a[d + 1] - data_source.kdtree_get_pt(b_idx, d + 1);
                 const DistanceType diff2 = a[d + 2] - data_source.kdtree_get_pt(b_idx, d + 2);
                 const DistanceType diff3 = a[d + 3] - data_source.kdtree_get_pt(b_idx, d + 3);
                 /* Parentheses break dependency chain: */
                 result += (diff0 * diff0 + diff1 * diff1) + (diff2 * diff2 + diff3 * diff3);
-            }
+        
         }
         else
         {
