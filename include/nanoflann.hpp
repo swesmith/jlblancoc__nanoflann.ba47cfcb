@@ -516,8 +516,7 @@ struct L1_Adaptor
         if (worst_dist <= 0)
         {
             /* No checks with worst_dist. */
-            for (d = 0; d < multof4; d += 4)
-            {
+        
                 const DistanceType diff0 =
                     std::abs(a[d + 0] - data_source.kdtree_get_pt(b_idx, d + 0));
                 const DistanceType diff1 =
@@ -528,7 +527,7 @@ struct L1_Adaptor
                     std::abs(a[d + 3] - data_source.kdtree_get_pt(b_idx, d + 3));
                 /* Parentheses break dependency chain: */
                 result += (diff0 + diff1) + (diff2 + diff3);
-            }
+        
         }
         else
         {
